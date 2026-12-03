@@ -1,0 +1,6 @@
+{
+  "name": "Bela",
+  "description": "Bela female AI voice assistant for realtime phone control, live notification reading, 24x7 lock-screen background mode, and sleep mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
